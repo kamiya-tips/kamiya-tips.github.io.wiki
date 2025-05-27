@@ -1,1 +1,1 @@
-Welcome to the kamiya-tips.github.io wiki!
+欢迎来到英雄村庄，一切故事开启的原点。
